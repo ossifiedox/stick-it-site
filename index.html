@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stick It</title>
+<meta name="description" content="Stick It helps you quit smoking and vaping by growing a plant with every smoke-free day.">
+<style>
+:root{--bg:#F1F3EF;--surface:#FFFFFF;--ink:#1B2A23;--ink-2:#5E6B64;--line:#E0E5DF;--leaf:#2F6A4F;color-scheme:light}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#101613;--surface:#171F1B;--ink:#E6ECE8;--ink-2:#9BA8A0;--line:#28332D;--leaf:#86BFA2;color-scheme:dark}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:680px;margin:0 auto;padding:40px 16px 56px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;color:inherit;text-decoration:none}
+.brand svg{width:36px;height:36px;display:block}
+nav{display:flex;gap:18px;font-size:15px}
+a{color:var(--leaf);text-underline-offset:3px}
+nav a[aria-current]{color:var(--ink);text-decoration:none;font-weight:600}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(34px,7vw,44px);line-height:1.1;margin:0 0 6px}
+.updated,.lead{color:var(--ink-2);margin:0 0 24px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;margin:0 0 14px;scroll-margin-top:16px}
+section:target{border-color:var(--leaf)}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:24px;line-height:1.2;margin:0 0 10px}
+p{margin:0 0 10px}
+ul{margin:0 0 10px;padding-left:20px}
+li{margin:0 0 6px}
+section>:last-child{margin-bottom:0}
+b{font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header><a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#2F6A4F"/><g fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8,9.63 L22.2,9.63 L22.2,31.23 A0.9,0.9 0 0,1 21.3,32.13 L18.7,32.13 A0.9,0.9 0 0,1 17.8,31.23 Z"/><path d="M17.8,26.53 L22.2,26.53"/><path d="M22.2,15.33 L23.6,14.03"/><path d="M23.6,14.03 C23.63,9.99 26.3,7.84 30.44,7.87 C30.03,11.99 27.62,14.42 23.6,14.03 Z"/><path d="M23.6,14.03 L27.84,10.21"/><path d="M17.8,19.73 L16.4,18.43"/><path d="M16.4,18.43 C13.08,18.75 11.09,16.74 10.75,13.34 C14.17,13.32 16.38,15.09 16.4,18.43 Z"/><path d="M16.4,18.43 L12.9,15.28"/></g></svg><span>Stick It</span></a>
+<nav aria-label="Legal"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of Use</a></nav></header>
+<h1>Stick It</h1>
+<p class="lead">Quit smoking and vaping by growing a plant (or a pet) with every smoke-free day.</p>
+<section>
+<h2>Legal</h2>
+<ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="privacy.html#health">Consumer health data</a></li><li><a href="privacy.html#delete">How to delete your data</a></li></ul>
+<p>Questions? Email [contact email].</p>
+</section>
+</main>
+</body>
+</html>
